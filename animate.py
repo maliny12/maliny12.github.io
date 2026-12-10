@@ -5,7 +5,7 @@ from ascii_magic import AsciiArt
 
 
 columns = 100
-font_size = 100
+font_size = 50
 width_ratio = 2.2
 threshold = 100
 
@@ -57,7 +57,7 @@ if __name__ == "__main__":
         "stars_ascii.gif",
         save_all=True,
         append_images=images[1:],
-        duration= [d * 1.5 for d in durations],
+        duration= [d * 3 for d in durations],
         loop=0,
     )
 

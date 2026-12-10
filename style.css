@@ -1,23 +1,27 @@
 .container {
     display: flex;
     flex-direction: column;
-        justify-content: center;
-        align-items: center;
-        height: 100vh;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
 }
 
 @import url('https://googleapis.com');
 
 body {
     font-family: 'DM Mono', monospace;
-    background-image: url("stars_ascii.gif");
+    background-image: url("stars_ascii-ezgif.com-crop.gif");
     background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
 }
 
 button {
     font-family: 'DM Mono', monospace;
     border-radius: 8px;
-    border: 2px solid #fff;
+    border: 2px solid transparent;
+    background-color: #81437f;
+    color: #fff;
 }
 
 
