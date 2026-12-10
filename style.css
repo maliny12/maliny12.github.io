@@ -10,10 +10,17 @@
 
 body {
     font-family: 'DM Mono', monospace;
+    background-image: url("stars_ascii.gif");
+    background-size: cover;
 }
 
 button {
     font-family: 'DM Mono', monospace;
     border-radius: 8px;
     border: 2px solid #fff;
+}
+
+
+p, h1 {
+    color: black;
 }
