@@ -1,0 +1,19 @@
+.container {
+    display: flex;
+    flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+}
+
+@import url('https://googleapis.com');
+
+body {
+    font-family: 'DM Mono', monospace;
+}
+
+button {
+    font-family: 'DM Mono', monospace;
+    border-radius: 8px;
+    border: 2px solid #fff;
+}
