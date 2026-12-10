@@ -1,0 +1,71 @@
+*, *::before, *::after {
+    box-sizing: border-box;
+}
+body {
+    margin: 0;
+    height: 100dvh;
+    padding: 1em;
+}
+ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background-color: transparent;
+    position: fixed;
+    top: 0;
+    width: 100%;
+}
+
+ul li {
+    float: left;
+}
+
+ul li a {
+    display: block;
+    color: white;
+    text-align: center;
+    padding: 14px 16px;
+    text-decoration: none;
+}
+
+ul li a:hover {
+    background-color: #111111;
+}
+
+.box {
+    background-color: #81437f;
+}
+
+.grid-container {
+    height: 100%;
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    grid-template-rows: repeat(2, minmax(0, 1fr));
+    gap: 1em;
+    grid-template-areas: "box-1 box-2 box-2 box-3"
+                         "box-1 box-4 box-5 box-5";
+}
+
+@media(max-width: 56em){
+    .grid-container{
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        grid-template-rows: repeat(3, minmax(0, 1fr));
+        grid-template-areas: "box-1 box-1 box-2"
+                             "box-1 box-1 box-3"
+                             "box-4 box-5 box-5";
+    }
+
+}
+
+@media(max-width: 42em) {
+    .grid-container {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        grid-template-rows: repeat(4, minmax(0, 1fr));
+        grid-template-areas: "box-1 box-2"
+                             "box-3 box-2"
+                            "box-3 box-4"
+                            "box-5 box-4";
+    }
+
+}
