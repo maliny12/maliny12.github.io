@@ -4,8 +4,8 @@ from PIL import Image, ImageDraw, ImageFont
 from ascii_magic import AsciiArt
 
 
-columns = 100
-font_size = 50
+columns = 180
+font_size = 15
 width_ratio = 2.2
 threshold = 100
 
