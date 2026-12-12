@@ -52,14 +52,39 @@ ul li a:hover {
     transition: 1s;
 }
 
-
-.grid-container:hover{
-grid-template-columns: 0fr 0fr 1fr 1fr;
-    grid-template-rows: 0fr 1fr;
+.grid-container:has(> :nth-child(1):hover){
+grid-template-columns: 1.5fr 1fr 1fr 1fr;
+    grid-template-rows: 1.25fr 1fr;
             
 }
 
+.grid-container:has(> :nth-child(2):hover) {
+    grid-template-columns: 1fr 1.5fr 1fr 1fr;
+    grid-template-rows: 1.25fr 1fr;
 
+}
+
+.grid-container:has(> :nth-child(3):hover) {
+    grid-template-columns: 1fr 1fr 1fr 1.5fr;
+    grid-template-rows: 1.25fr 1fr;
+
+}
+
+.grid-container:has(> :nth-child(4):hover) {
+    grid-template-columns: 1fr 1.5fr 1fr 1fr;
+    grid-template-rows: 1fr 1.25fr;
+
+}
+
+.grid-container:has(> :nth-child(5):hover) {
+    grid-template-columns: 1fr 1fr 1.5fr 1fr;
+    grid-template-rows: 1fr 1.25fr;
+}
+
+.grid-container:has(> :nth-child(5):focus) {
+    grid-template-columns: 0fr 0fr 1fr 0fr;
+    grid-template-rows: 0fr 1fr;
+}
 
 .grid-panels {
     display: grid;
@@ -67,9 +92,6 @@ grid-template-columns: 0fr 0fr 1fr 1fr;
     gap: 1rem;
     transition: grid-template-columns 0.4s ease;
 }
-
-
-
 
 
 @media(max-width: 56em){
@@ -80,7 +102,6 @@ grid-template-columns: 0fr 0fr 1fr 1fr;
                              "box-1 box-1 box-3"
                              "box-4 box-5 box-5";
     }
-
 }
 
 @media(max-width: 42em) {
